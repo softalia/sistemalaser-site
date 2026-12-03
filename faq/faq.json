@@ -225,6 +225,11 @@
           "answer": "Além do cadastro pela equipe, formulários configuráveis e compartilháveis podem captar novos leads e encaminhá-los para o fluxo comercial."
         },
         {
+          "id": "crm-rastreamento-utm",
+          "question": "Como saber de qual campanha veio um lead?",
+          "answer": "Gere um link de campanha com parâmetros UTM no formulário do Sistema Laser e compartilhe em canais como Google Ads, Instagram ou WhatsApp. O CRM registra a origem e a campanha do envio. As colunas de captação podem ser exibidas nos relatórios e exportadas."
+        },
+        {
           "id": "crm-clientes-atuais",
           "question": "O CRM também acompanha clientes atuais?",
           "answer": "Sim. A Jornada do Cliente reúne pedidos e oportunidades relacionados aos clientes atuais, preservando histórico e contexto."
