@@ -28,8 +28,8 @@
         },
         {
           "id": "filiais-parceiros",
-          "question": "Posso gerenciar filiais e equipamentos de parceiros?",
-          "answer": "Sim. O Master inclui filiais, proprietários, permissões avançadas e comissionamento de equipamentos em comodato."
+          "question": "Posso gerenciar filiais, parceiros e equipamentos em comodato?",
+          "answer": "Sim. O Master inclui gestão de filiais, cadastro de parceiros e proprietários, permissões avançadas e comissões de equipamentos em comodato."
         },
         {
           "id": "migracao",
@@ -158,7 +158,7 @@
         {
           "id": "financeiro-integrado",
           "question": "O financeiro se integra aos outros módulos?",
-          "answer": "Sim. Receitas, despesas, cobranças, comissões e resultados podem ser relacionados a locações, clientes, equipamentos, estoque, manutenção, parceiros e filiais."
+          "answer": "Sim. Receitas, despesas, cobranças, comissões e resultados podem ser relacionados a locações, clientes, equipamentos, estoque, manutenção, filiais, parceiros e equipamentos em comodato."
         },
         {
           "id": "caixas-motoristas",

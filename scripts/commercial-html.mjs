@@ -80,7 +80,7 @@ export function renderPaths() {
     [
       '04',
       'Estruturar uma operação maior',
-      'Filiais, parceiros, integrações ou infraestrutura com necessidades próprias.',
+      'Filiais, parceiros, equipamentos em comodato, integrações ou infraestrutura com necessidades próprias.',
       'planos.html#custom-plan-title',
       'Avaliar minha estrutura',
     ],

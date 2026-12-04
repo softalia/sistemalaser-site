@@ -117,7 +117,7 @@
         starter: 'Até 8 equipamentos e 3 usuários, com agenda e financeiro.',
         pro: 'Até 15 equipamentos e 7 usuários, com CRM, cobranças, estoque, documentos e API.',
         master:
-          'Equipamentos e usuários ilimitados, com filiais, parceiros e automação com a LILA.',
+          'Equipamentos e usuários ilimitados, com gestão de filiais, parceiros e equipamentos em comodato e automação com a LILA.',
       };
       title.textContent = planNames[plan];
       reason.textContent = `Para ${count} equipamentos e ${people} usuários, considerando os recursos escolhidos. ${limits[plan]} Confira os detalhes e as condições dos serviços integrados.`;

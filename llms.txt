@@ -2,7 +2,7 @@
 
 > Software online de gestão para empresas de locação de equipamentos estéticos, médicos, hospitalares e lasers; ferramentas e máquinas de grande porte e de construção civil; equipamentos eletrônicos, máquinas de café expresso e outros ativos alugáveis.
 
-O Sistema Laser conecta comercial, agenda, logística, documentos, financeiro, atendimento e notas fiscais em uma única plataforma. Também integra equipamentos, clientes, contratos, protocolos, estoque, parceiros, cobranças e automação via WhatsApp. A plataforma funciona em computador, celular e tablet.
+O Sistema Laser conecta comercial, agenda, logística, documentos, financeiro, atendimento e notas fiscais em uma única plataforma. Também integra equipamentos, clientes, contratos, protocolos, estoque, filiais, parceiros, equipamentos em comodato, cobranças e automação via WhatsApp. A plataforma funciona em computador, celular e tablet.
 
 ## Diferenciais e autoridade
 
