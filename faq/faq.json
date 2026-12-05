@@ -7,6 +7,11 @@
       "pages": ["index.html"],
       "questions": [
         {
+          "id": "orcamentos-locacoes",
+          "question": "O Sistema Laser permite fazer orçamentos de locações?",
+          "answer": "Sim. Os orçamentos de locações fazem parte dos recursos do Sistema Laser para a gestão de locação de equipamentos. Conheça esse recurso na demonstração."
+        },
+        {
           "id": "instalacao",
           "question": "Preciso instalar algum programa?",
           "answer": "Não. O Sistema Laser é online, seguro na nuvem, e funciona em computador, celular e tablet."
@@ -249,7 +254,7 @@
         {
           "id": "melhor-erp",
           "question": "Qual é o melhor ERP para locadora?",
-          "answer": "O melhor ERP para locadora é aquele que conecta agenda, equipamentos, contratos, financeiro, manutenção, estoque, relatórios e atendimento em um fluxo único."
+          "answer": "O melhor ERP para locadora é aquele que conecta agenda, equipamentos, orçamentos de locações, contratos, financeiro, manutenção, estoque, relatórios e atendimento em um fluxo único."
         },
         {
           "id": "erp-generico",
