@@ -240,6 +240,11 @@
           "answer": "Sim. A Jornada do Cliente reúne pedidos e oportunidades relacionados aos clientes atuais, preservando histórico e contexto."
         },
         {
+          "id": "crm-orcamentos-locacoes",
+          "question": "Posso vincular orçamentos de locações ao CRM e enviá-los pelo WhatsApp?",
+          "answer": "Sim. Você pode vincular orçamentos de locações a oportunidades, negócios e leads no CRM do Sistema Laser e enviar o orçamento ao cliente pelo WhatsApp."
+        },
+        {
           "id": "plano-crm",
           "question": "Em qual plano o CRM está disponível?",
           "answer": "O CRM está incluído nos planos Pro e Master do Sistema Laser."
