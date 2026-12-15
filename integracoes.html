@@ -3,10 +3,12 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Integrações e API para locadoras | Sistema Laser</title>
+    <title>
+      Integrações, servidor MCP e API para locadoras | Sistema Laser
+    </title>
     <meta
       name="description"
-      content="API ampla para agentes de IA, sistemas e CRM, com OpenAPI v3 e guias para LLMs. Integre locações, financeiro, documentos e outros módulos documentados."
+      content="Conecte agentes de IA pelo servidor MCP do Sistema Laser para consultar dados e executar tarefas de locação. Integre outros sistemas pela API."
     />
     <link
       rel="canonical"
@@ -20,11 +22,11 @@
     />
     <meta
       property="og:title"
-      content="Integrações: API, agentes de IA, WhatsApp, Asaas e Banco Inter | Sistema Laser"
+      content="Integrações: MCP, API, WhatsApp, Asaas e Banco Inter | Sistema Laser"
     />
     <meta
       property="og:description"
-      content="Conecte agentes de IA e sistemas à API ampla do Sistema Laser. Locações, cobranças e notas fiscais são exemplos entre os módulos e operações documentados."
+      content="Conecte seu agente de IA ao servidor MCP do Sistema Laser para consultar locações, criar cobranças e executar outras tarefas autorizadas."
     />
     <meta
       property="og:image"
@@ -39,11 +41,11 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Integrações: API, agentes de IA, WhatsApp, Asaas e Banco Inter | Sistema Laser"
+      content="Integrações: MCP, API, WhatsApp, Asaas e Banco Inter | Sistema Laser"
     />
     <meta
       name="twitter:description"
-      content="API ampla para agentes, sistemas e CRM: integre os módulos e operações documentados com OpenAPI v3, Swagger, llms.txt e llms-full.txt."
+      content="Consulte dados e execute tarefas com seu agente de IA pelo servidor MCP do Sistema Laser. Use a API para conectar outros sistemas."
     />
     <meta
       name="twitter:image"
@@ -88,9 +90,9 @@
         "@graph": [
           {
             "@type": "WebPage",
-            "name": "Integrações: API, agentes de IA, WhatsApp, Asaas e Banco Inter",
+            "name": "Integrações: MCP, API, WhatsApp, Asaas e Banco Inter",
             "url": "https://www.sistemalaser.com.br/integracoes.html",
-            "description": "API ampla para agentes de IA, sistemas e CRM, com OpenAPI v3 e guias para LLMs. Integre locações, financeiro, documentos e outros módulos documentados.",
+            "description": "Conecte agentes de IA pelo servidor MCP do Sistema Laser para consultar dados e executar tarefas de locação. Integre outros sistemas pela API.",
             "primaryImageOfPage": "https://www.sistemalaser.com.br/assets/img/sistema/sll-integracao-api.webp",
             "isPartOf": { "@id": "https://www.sistemalaser.com.br/#website" }
           },
@@ -134,20 +136,64 @@
             O Sistema Laser conversa com o restante da sua operação.
           </h1>
           <p class="hero-copy">
-            Conecte agentes de IA, seu CRM favorito, portais e sistemas
-            internos. Automatize locações, cobranças, notas fiscais e muito mais
-            pela API, além de integrar atendimento e recebimentos à rotina da
-            empresa.
+            Conecte seu agente de IA ao servidor MCP do Sistema Laser para
+            consultar dados e executar tarefas. Integre também seu CRM, portais
+            e sistemas internos pela API e conecte atendimento e recebimentos à
+            rotina da empresa.
           </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#mcp">Conhecer o servidor MCP</a>
+          </div>
         </div>
       </header>
+      <section class="section-space surface-section" id="mcp">
+        <div class="container">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-6">
+              <span class="eyebrow">Servidor MCP</span>
+              <h2 class="section-title">
+                Consulte dados e execute tarefas sem sair da conversa.
+              </h2>
+              <p class="section-lead">
+                O Sistema Laser oferece um servidor MCP (Model Context Protocol)
+                integrado à plataforma. Conecte um agente de IA compatível para
+                pedir, em linguagem natural, que ele consulte dados da sua
+                locadora e execute tarefas no sistema.
+              </p>
+            </div>
+            <div class="col-lg-6">
+              <h3>O que você pode pedir ao agente</h3>
+              <ul class="feature-list mt-3">
+                <li>Consultar locações e equipamentos</li>
+                <li>Registrar uma nova locação</li>
+                <li>Criar uma cobrança ou emitir uma nota fiscal</li>
+              </ul>
+              <p>
+                As ferramentas disponíveis seguem o plano da locadora e as
+                permissões de consulta e escrita da chave de API usada na
+                conexão.
+              </p>
+              <h3>Como conectar</h3>
+              <p>
+                No Sistema Laser, vá a <strong>Preferências → API</strong> e
+                abra <strong>Servidor MCP</strong>. Copie o endereço para um
+                agente compatível com MCP remoto e autorize a conexão na tela do
+                Sistema Laser.
+              </p>
+              <a class="btn btn-surface" href="index.html#demonstracao"
+                >Ver o MCP em uma demonstração</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
       <section class="feature-section" id="api">
         <div class="container">
           <div class="row g-5 align-items-center">
             <div class="col-lg-6 order-lg-2">
               <span class="eyebrow">API e agentes de IA</span>
               <h2 class="section-title">
-                Seus agentes também podem operar o Sistema Laser.
+                Conecte outros sistemas pela API do Sistema Laser.
               </h2>
               <p class="section-lead">
                 Integre o Sistema Laser com agentes como ChatGPT Codex, Claude,

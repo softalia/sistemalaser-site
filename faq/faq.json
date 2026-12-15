@@ -533,6 +533,11 @@
           "answer": "Sim. Agentes como ChatGPT Codex, Claude, Gemini, Grok e outros podem usar a API para consultar e criar locações, criar cobranças, emitir notas fiscais, tratar do CRM e muito mais, conforme as permissões da chave de API e os recursos do plano. Locações, cobranças e notas fiscais são exemplos. A API também abrange outros módulos e operações documentados, como pessoas, equipamentos, financeiro, documentos e CRM, conforme o plano e as permissões da chave."
         },
         {
+          "id": "integracoes-servidor-mcp",
+          "question": "O Sistema Laser tem um servidor MCP? O que o agente pode fazer?",
+          "answer": "Sim. O servidor MCP do Sistema Laser permite que agentes de IA compatíveis consultem dados, como locações e equipamentos, e executem tarefas, como registrar locações, criar cobranças e emitir notas fiscais. As ferramentas disponíveis dependem do plano e das permissões de consulta e escrita da chave de API. Para conectar o agente, veja o endereço e as instruções em Preferências → API → Servidor MCP no Sistema Laser."
+        },
+        {
           "id": "api-documentacao",
           "question": "Qual documentação está disponível para integrar sistemas e LLMs?",
           "answer": "A API segue o padrão OpenAPI v3 e oferece Swagger, llms.txt e llms-full.txt. O último é um guia completo para LLMs, com operações, parâmetros e exemplos para que agentes compreendam imediatamente como conectar sistemas internos, portais, CRM e outras automações. O guia descreve o alcance amplo da API, incluindo módulos e operações além de locações, cobranças e notas fiscais."
