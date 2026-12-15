@@ -101,8 +101,9 @@ publicada no GitHub Pages.
 ## GitHub Pages
 
 O site continua estático e compatível com GitHub Pages. O workflow
-`.github/workflows/build-site.yml` roda `make validate`, envia `dist/` como
-artefato do Pages e publica esse diretório.
+`.github/workflows/build-site.yml` roda `make validate` e envia `dist/` como
+artefato do Pages no job `build`. O job `deploy` depende do sucesso do build
+e publica o artefato.
 
 ### Configuração no GitHub
 
@@ -124,14 +125,8 @@ O diretório `dist/` não deve ser versionado. Ele é recriado localmente por
 
 O workflow usado para publicação é `.github/workflows/build-site.yml`.
 
-Ele precisa das permissões abaixo para publicar no Pages:
-
-```yaml
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-```
+O job `build` usa `contents: read` e `pages: read`. O job `deploy` usa
+`pages: write` e `id-token: write`.
 
 O deploy usa estas Actions oficiais:
 
