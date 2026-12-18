@@ -4157,6 +4157,34 @@
       "modified": "2026-12-17T07:05:17.470795",
       "author": "Geovana",
       "word_count": 366
+    },
+    {
+      "slug": "servidor-mcp-agentes-ia-locadora-laser",
+      "title": "Servidor MCP do Sistema Laser: peça ao agente de IA e ele executa na sua locadora",
+      "description": "Conecte um agente de IA ao servidor MCP do Sistema Laser para consultar locações e equipamentos, registrar locações e criar cobranças em linguagem natural, com permissões controladas.",
+      "seoTitle": "Servidor MCP e agentes de IA para locadoras | Sistema Laser",
+      "seoDescription": "Peça ao agente de IA em linguagem natural: consulte locações, registre locações e crie cobranças pelo servidor MCP do Sistema Laser, conforme plano e permissões.",
+      "date": "2026-12-16T09:04:29.727869-03:00",
+      "modified": "2026-12-16T09:04:29.727869-03:00",
+      "author": "Mila",
+      "category": "Integrações",
+      "tags": [
+        "Servidor MCP",
+        "Agentes de IA",
+        "Locadora de Laser"
+      ],
+      "keywords": [
+        "servidor mcp locadora",
+        "agentes de ia locacao equipamentos",
+        "sistema laser mcp"
+      ],
+      "heroTitle": "Peça ao agente de IA. Ele executa no sistema.",
+      "heroCopy": "Servidor MCP integrado: consulte dados e execute tarefas da locadora em linguagem natural, sem sair da conversa.",
+      "readingTime": "3 min",
+      "image": "images/2026/12/16/2026-12-16-servidor-mcp-agentes-ia-locadora-laser-mila-feed-01.svg",
+      "url": "blog/servidor-mcp-agentes-ia-locadora-laser.html",
+      "word_count": 372,
+      "contentHtml": "<p>Quantas vezes por dia a equipe da sua locadora para o que está fazendo para consultar uma locação, conferir a disponibilidade de um equipamento ou criar uma cobrança? Com o servidor MCP do Sistema Laser, esse pedido pode ser feito em linguagem natural, dentro da conversa com um agente de IA compatível, sem abrir tela por tela do sistema.</p><figure class=\"my-4 text-center\"><img src=\"images/2026/12/16/2026-12-16-servidor-mcp-agentes-ia-locadora-laser-mila-feed-01.svg\" width=\"1080\" height=\"1350\" alt=\"Servidor MCP do Sistema Laser: peça ao agente de IA e ele executa no sistema\" class=\"img-fluid rounded\" loading=\"lazy\"></figure><h2>O que é o servidor MCP</h2><p>MCP é a sigla de Model Context Protocol, um padrão aberto que permite a agentes de IA se conectarem a sistemas externos com ferramentas bem definidas. O Sistema Laser oferece um servidor MCP integrado à plataforma: você conecta um agente compatível, autoriza a conexão e passa a pedir, conversando, que ele consulte dados da sua locadora e execute tarefas no sistema.</p><h2>O que você pode pedir ao agente</h2><ul><li><strong>Consultar locações e equipamentos</strong> — por exemplo, o que está locado hoje, o que volta amanhã ou onde está um aparelho específico.</li><li><strong>Registrar uma nova locação</strong> a partir das informações passadas na conversa.</li><li><strong>Criar uma cobrança ou emitir uma nota fiscal</strong> sem sair do atendimento.</li></ul><p>As ferramentas disponíveis seguem o plano da locadora e as permissões de consulta e escrita da chave de API usada na conexão. Ou seja: o agente só enxerga e só executa o que você autorizou. Veja os detalhes na página de <a href=\"../integracoes.html#mcp\">integrações e servidor MCP</a>.</p><figure class=\"my-4 text-center\"><img src=\"images/2026/12/16/2026-12-16-servidor-mcp-agentes-ia-locadora-laser-mila-feed-02.svg\" width=\"720\" height=\"1280\" alt=\"Consultar locações, registrar locação e criar cobrança pelo agente de IA\" class=\"img-fluid rounded\" loading=\"lazy\"></figure><h2>Como conectar</h2><p>No Sistema Laser, vá a <strong>Preferências → API</strong> e abra <strong>Servidor MCP</strong>. Copie o endereço para um agente compatível com MCP remoto e autorize a conexão na tela do Sistema Laser.</p><h2>Dica prática: comece só com consultas</h2><p>A forma mais segura de adotar é liberar primeiro apenas as permissões de consulta. A equipe ganha velocidade nas perguntas do dia a dia, você observa o uso por algumas semanas e só depois libera a escrita — e apenas para quem realmente precisa registrar locações ou criar cobranças pelo agente.</p><p>Publicamos esta funcionalidade também no Instagram: veja o <a href=\"https://www.instagram.com/p/DhAjrjLjvx3/\">post</a> e o <a href=\"https://www.instagram.com/reel/DhAjtLmubVL/\">Reels narrado</a> na @meusistemalaser.</p><p>Quer ver o servidor MCP funcionando com os dados da sua locadora?</p><p><a class=\"btn btn-primary\" href=\"../index.html#demonstracao\">Solicitar demonstração</a></p>"
     }
   ]
 }
