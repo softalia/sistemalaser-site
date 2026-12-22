@@ -4357,6 +4357,36 @@
       "author": "Mila",
       "word_count": 271,
       "contentHtml": "<p>A clínica confirmou, a agenda está fechada e o equipamento está pronto para sair. Só falta uma coisa: o contrato, ainda sendo montado no copiar e colar. É nesse momento que a entrega atrasa — e, com pressa, aumenta o risco de enviar uma versão antiga do documento ou esquecer um dado importante da locação.</p>\n<figure class=\"my-4 text-center\"><img src=\"images/2026/12/21/2026-12-21-contrato-atrasa-entrega-minutas-automaticas-locadora-mila-feed-01.svg\" width=\"1080\" height=\"1350\" class=\"img-fluid rounded\" alt=\"Minuta automática de contrato gerada no Sistema Laser a partir de modelo, com dados do cliente e do equipamento\" loading=\"lazy\"></figure>\n<h2>Do modelo à minuta, sem reconstruir o documento</h2>\n<p>No Sistema Laser, as minutas automáticas de contrato nascem de modelos reutilizáveis definidos pela própria locadora, já conectadas ao cadastro do cliente e do equipamento alugado. Em vez de reconstruir o texto a cada locação, a equipe gera a minuta a partir do modelo e revisa só o que muda naquela operação. O documento fica vinculado ao registro da locação, junto de protocolos e recibos, formando um histórico consultável por toda a equipe.</p>\n<h2>Assinatura e acompanhamento no mesmo fluxo</h2>\n<p>Com a minuta pronta, o próximo passo é enviar para assinatura eletrônica ou apenas como notificação para ciência do destinatário, conforme a situação. O painel de acompanhamento mostra a situação de cada envio e o controle de validade, sem depender de planilhas ou pastas soltas. As minutas automáticas e a assinatura eletrônica estão nos planos Pro e Master; veja o conjunto de <a href=\"../funcionalidades.html\">funcionalidades</a> do sistema.</p>\n<figure class=\"my-4 text-center\"><img src=\"images/2026/12/21/2026-12-21-contrato-atrasa-entrega-minutas-automaticas-locadora-mila-feed-02.svg\" width=\"1080\" height=\"1350\" class=\"img-fluid rounded\" alt=\"Passo a passo das minutas automáticas: modelo, geração, revisão, assinatura e acompanhamento\" loading=\"lazy\"></figure>\n<h2>Uma orientação prática</h2>\n<p>Padronize os modelos uma vez, com os termos que a sua operação usa sempre, e deixe para a hora da locação apenas as condições específicas. Quanto menos texto a equipe precisa montar na pressa, menor o retrabalho e mais previsível fica o horário de entrega do equipamento.</p>\n<p>Veja também esta edição no Instagram: <a href=\"https://www.instagram.com/p/DhN2_t5jDeZ/\">post</a> e <a href=\"https://www.instagram.com/reel/DhN3BP3My_8/\">Reels narrado</a> na @meusistemalaser.</p>\n<p><a class=\"btn btn-primary\" href=\"../index.html#demonstracao\">Solicitar demonstração</a></p>"
+    },
+    {
+      "title": "Digitando tudo duas vezes? API e webhooks conectam a sua locadora",
+      "heroTitle": "Digitando tudo duas vezes porque os sistemas não conversam?",
+      "category": "Produto e novidades",
+      "description": "API conecta CRM, portais e sistemas internos ao Sistema Laser e webhooks avisam quando um evento acontece, sem relançar pedido na mão.",
+      "seoTitle": "API e webhooks para locadoras: pare de digitar duas vezes | Sistema Laser",
+      "seoDescription": "Conecte CRM, portais e sistemas internos ao Sistema Laser pela API e receba eventos por webhooks. Menos retrabalho e erro de digitação na locadora.",
+      "heroCopy": "O pedido entra uma vez e acompanha a locação, sem relançamento manual entre sistemas.",
+      "readingTime": "3 min",
+      "tags": [
+        "Sistema Laser",
+        "software para locadora",
+        "integrações",
+        "API",
+        "webhooks"
+      ],
+      "keywords": [
+        "api locadora equipamentos",
+        "webhooks locacao laser",
+        "integrar crm locadora"
+      ],
+      "slug": "digitando-duas-vezes-api-webhooks-locadora",
+      "url": "blog/digitando-duas-vezes-api-webhooks-locadora.html",
+      "image": "images/2026/12/21/2026-12-21-digitando-duas-vezes-api-webhooks-locadora-mila-feed-01.svg",
+      "date": "2026-12-21T22:35:00-03:00",
+      "modified": "2026-12-21T22:35:00-03:00",
+      "author": "Mila",
+      "word_count": 272,
+      "contentHtml": "<p>O pedido chega por um canal, alguém relança tudo na mão em outro sistema, o status muda e ninguém fica sabendo. Esse é o custo escondido de uma operação em que os sistemas não conversam: retrabalho, erro de digitação e a equipe gastando tempo copiando dado em vez de atender a clínica que alugou o equipamento.</p>\n<figure class=\"my-4 text-center\"><img src=\"images/2026/12/21/2026-12-21-digitando-duas-vezes-api-webhooks-locadora-mila-feed-01.svg\" width=\"1080\" height=\"1350\" class=\"img-fluid rounded\" alt=\"API e webhooks do Sistema Laser conectando CRM, portais e sistemas internos da locadora\" loading=\"lazy\"></figure>\n<h2>Onde a digitação duplicada mora</h2>\n<p>Antes de integrar qualquer coisa, vale mapear onde a mesma informação é digitada duas vezes: o pedido que entra pelo site ou pelo CRM e é relançado na agenda, o cadastro do cliente repetido em cada ferramenta, a cobrança criada à mão depois que a locação já foi fechada. É nesses pontos que a integração paga o investimento primeiro, porque cada relançamento manual é uma chance de erro e de atraso.</p>\n<h2>API para conectar, webhooks para avisar</h2>\n<p>No Sistema Laser, a API conecta seu CRM, portais e sistemas internos à operação da locadora, com permissões de consulta e escrita por chave de API, conforme o plano. Já os webhooks avisam quando um evento relevante acontece na plataforma, disparando ações em outros serviços sem ninguém precisar ficar conferindo tela. API e webhooks estão nos planos Pro e Master; veja o conjunto de <a href=\"../integracoes.html\">integrações</a> do sistema.</p>\n<figure class=\"my-4 text-center\"><img src=\"images/2026/12/21/2026-12-21-digitando-duas-vezes-api-webhooks-locadora-mila-feed-02.svg\" width=\"1080\" height=\"1350\" class=\"img-fluid rounded\" alt=\"Passo a passo do que conectar primeiro: mapear duplicações, conectar o canal, definir eventos e permissões\" loading=\"lazy\"></figure>\n<h2>Uma orientação prática</h2>\n<p>Comece pelo canal de entrada que mais gera relançamento, defina quais eventos merecem aviso automático e teste o fluxo com uma única locação antes de escalar para a operação inteira. Integração boa é a que some da rotina: o dado entra uma vez e acompanha a locação até o recebimento.</p>\n<p>Veja também esta edição no Instagram: <a href=\"https://www.instagram.com/p/DhO3wGYj3-t/\">post</a> e <a href=\"https://www.instagram.com/reel/DhO32FNThDL/\">Reels narrado</a> na @meusistemalaser.</p>\n<p><a class=\"btn btn-primary\" href=\"../index.html#demonstracao\">Solicitar demonstração</a></p>"
     }
   ]
 }
